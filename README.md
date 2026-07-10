@@ -4,17 +4,27 @@ A mobile application developed using **MIT App Inventor** that allows users to c
 
 ## Features
 
-- 🎤 Voice command recognition
-- 🏠 Home appliance control
-- 🌐 Web communication with IoT devices
+- 🎤 Voice command recognition using the device's microphone
+- 💡 Say **"ON"** to turn the connected device **ON**
+- 🔌 Say **"OFF"** to turn the connected device **OFF**
+- 🌐 Sends commands to IoT devices through a Web component
 - 📱 Simple and intuitive mobile interface
-- ⚡ Real-time status display
+- ⚡ Displays the current device status in real time
+
+## How It Works
+
+1. Tap the **MIC** button.
+2. Speak a command:
+   - **"ON"** → Turns the connected device ON.
+   - **"OFF"** → Turns the connected device OFF.
+3. The app recognizes the speech and sends the appropriate command to the connected IoT device.
+4. The status on the screen updates to reflect the current device state.
 
 ## Use Cases
 
 - Smart home automation
+- Voice-controlled appliance management
 - IoT learning project
-- Voice-controlled device management
 - Mobile application development
 
 ## Screenshots
@@ -34,8 +44,8 @@ A mobile application developed using **MIT App Inventor** that allows users to c
 
 ## Future Improvements
 
-- Support multiple rooms
+- Support multiple smart devices
 - Device scheduling
 - User authentication
-- Bluetooth and Wi-Fi control
+- Bluetooth and Wi-Fi connectivity
 - Google Assistant integration
