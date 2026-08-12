@@ -49,3 +49,10 @@ A mobile application developed using **MIT App Inventor** that allows users to c
 - User authentication
 - Bluetooth and Wi-Fi connectivity
 - Google Assistant integration
+
+## Installation
+
+1. Download the APK from this repository.
+2. Install the application on an Android device.
+3. Allow microphone permissions when prompted.
+4. Use the MIC button to give voice commands.
